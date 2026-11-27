@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.dr-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+
+.dr-nav {
+    height: 120px;
+    background: linear-gradient( to bottom, #00cc66, #00ffff, #0099cc );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 20px blue;
+}
+
+    .dr-nav h1 {
+        font-family: Georgia, serif;
+        font-style: italic;
+        color: darkred;
+        font-size: 30px;
+    }
+
+
+/* Main */
+
+.dr-section {
+    flex: 1;
+    margin-top: 70px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+    .dr-section h1 {
+        margin-bottom: 25px;
+    }
+
+
+/* Table */
+
+.dr-table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 80%;
+    border: 4px double #00a6a6;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+    .dr-table th,
+    .dr-table td {
+        padding: 18px;
+        border: 1px solid #d88;
+        text-align: left;
+    }
+
+    .dr-table th {
+        font-weight: bold;
+    }
+
+
+/* Delete button */
+
+.dr-delete-button {
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+
+/* Messages */
+
+.dr-success {
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.dr-error {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+/* Footer */
+
+.dr-footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}

@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.ror-container {
+    min-height: 100vh;
+}
+
+.ror-nav {
+    height: 120px;
+    background-color: cyan;
+    box-shadow: 0 2px 20px blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .ror-nav h1 {
+        font-size: 28px;
+        font-style: italic;
+        text-align: center;
+    }
+
+.ror-section {
+    margin-top: 70px;
+    margin-left: 200px;
+}
+
+    .ror-section h1 {
+        margin-bottom: 20px;
+    }
+
+    .ror-section h2 {
+        margin-bottom: 20px;
+    }
+
+.ror-table {
+    border-spacing: 0;
+    border: 5px double cyan;
+    border-radius: 10px;
+    width: 700px;
+}
+
+    .ror-table th {
+        border: 1px solid red;
+        padding: 20px;
+        text-align: left;
+        width: 180px;
+    }
+
+    .ror-table td {
+        border: 1px solid red;
+        padding: 20px;
+    }
+
+    .ror-table textarea {
+        width: 100%;
+        min-height: 100px;
+        padding: 10px;
+        resize: vertical;
+    }
+
+.ror-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.ror-error {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.ror-success {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.ror-footer {
+    text-align: center;
+    margin-top: 130px;
+}

@@ -1,0 +1,111 @@
+/* Main Container */
+.sr-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Header */
+.sr-nav {
+    background: linear-gradient( to bottom, #00cc66, #00bfff, #00a9e0 );
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 5px 15px #888;
+}
+
+    .sr-nav h1 {
+        margin: 0;
+        font-style: italic;
+        color: red;
+    }
+
+
+/* Main Section */
+.sr-section {
+    flex: 1;
+    padding: 50px 10%;
+}
+
+
+    .sr-section h1 {
+        margin-bottom: 10px;
+    }
+
+
+/* Search Form */
+.sr-search-form {
+    margin-top: 15px;
+}
+
+
+    .sr-search-form label {
+        font-weight: bold;
+    }
+
+
+    .sr-search-form input {
+        width: 250px;
+        padding: 8px;
+        margin-top: 8px;
+        border: 1px solid #888;
+        border-radius: 3px;
+    }
+
+
+    .sr-search-form button {
+        padding: 8px 20px;
+        cursor: pointer;
+    }
+
+
+/* Error Message */
+.sr-error {
+    color: red;
+    font-weight: bold;
+}
+
+
+/* General Message */
+.sr-message {
+    color: red;
+    font-weight: bold;
+}
+
+
+/* Results Table */
+.sr-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    border: 3px solid #00a9c7;
+    border-radius: 10px;
+}
+
+
+    .sr-table th,
+    .sr-table td {
+        padding: 12px;
+        border: 1px solid #e08080;
+        text-align: left;
+    }
+
+
+    .sr-table th {
+        font-weight: bold;
+    }
+
+
+/* Close Request */
+.sr-close-button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+
+/* Footer */
+.sr-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}

@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.rr-container {
+    min-height: 100vh;
+    border: 2px solid cyan;
+    display: flex;
+    flex-direction: column;
+}
+
+.rr-nav {
+    padding: 20px;
+    height: 60px;
+    width: auto;
+    color: brown;
+    background-color: cyan;
+    box-shadow: 0 2px 80px blue;
+    text-align: center;
+}
+
+.rr-section {
+    margin-top: 7%;
+    margin-left: 5%;
+    flex: 1;
+}
+
+    .rr-section h1 {
+        margin-bottom: 40px;
+    }
+
+    .rr-section h2 {
+        margin-bottom: 40px;
+    }
+
+.rr-formGroup label {
+    font-size: 18px;
+}
+
+.rr-formGroup input {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    width: 300px;
+    height: 25px;
+}
+
+.rr-formGroup textarea {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.rr-formGroup button {
+    padding: 8px 20px;
+    margin-bottom: 20px;
+}
+
+.rr-success {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.rr-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+}
