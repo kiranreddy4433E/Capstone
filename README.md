@@ -1,5 +1,3 @@
-
-```markdown
 # Service Help Desk — IT Service Request Management System
 
 A full-stack IT service request and ticket tracking application built with **ASP.NET Core Web API**, **C#**, **Entity Framework Core**, **SQLite**, and **React (Vite)**. Designed for internal IT support teams and small-to-medium businesses (SMBs) to streamline ticket submission, lifecycle tracking, search, and administrative resolution.
@@ -83,9 +81,7 @@ capstone/
 │   └── Devops Case study output.pdf                # CI/CD pipeline documentation & case study
 ├── azure-pipelines.yml                             # Azure DevOps build pipeline definition
 └── CapstoneSolution.sln                            # Visual Studio Solution file
-
 ```
-
 ---
 
 ## 🚀 Getting Started
@@ -158,7 +154,7 @@ npm run dev
 
 ## 👤 Author
 
-**Kiran Reddy**
+**Kiran Reddy** 
 
 * GitHub: [@kiranreddy4433E](https://github.com/kiranreddy4433E)
 
